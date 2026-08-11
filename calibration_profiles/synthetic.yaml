@@ -1,0 +1,99 @@
+cameras:
+  CAM_01:
+    extrinsic:
+      homography_matrix:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      scale_x: 1.0
+      scale_y: 1.0
+    intrinsic:
+      camera_matrix: &id001
+      - - 800
+        - 0
+        - 400
+      - - 0
+        - 800
+        - 300
+      - - 0
+        - 0
+        - 1
+      dist_coeffs: &id002
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      image_size:
+      - 800
+      - 600
+      reprojection_error: 0.0
+  CAM_02:
+    extrinsic:
+      homography_matrix:
+      - - 1.0
+        - 0.0
+        - 600.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      scale_x: 1.0
+      scale_y: 1.0
+    intrinsic:
+      camera_matrix: *id001
+      dist_coeffs: *id002
+      image_size:
+      - 800
+      - 600
+      reprojection_error: 0.0
+  CAM_03:
+    extrinsic:
+      homography_matrix:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 400.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      scale_x: 1.0
+      scale_y: 1.0
+    intrinsic:
+      camera_matrix: *id001
+      dist_coeffs: *id002
+      image_size:
+      - 800
+      - 600
+      reprojection_error: 0.0
+  CAM_04:
+    extrinsic:
+      homography_matrix:
+      - - 1.0
+        - 0.0
+        - 600.0
+      - - 0.0
+        - 1.0
+        - 400.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      scale_x: 1.0
+      scale_y: 1.0
+    intrinsic:
+      camera_matrix: *id001
+      dist_coeffs: *id002
+      image_size:
+      - 800
+      - 600
+      reprojection_error: 0.0
